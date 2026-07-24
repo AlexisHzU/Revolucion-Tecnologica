@@ -1,12 +1,41 @@
+//import Introduccion from "@/components/trabajo.jsx";
 
 export default function Home(){
     
     
     return(
-        <main>
+        <main className="main" id="inicio">
+            <section id="inicio">
+                <div>
+                    <p>funciona la cagada</p>
+                </div>
+            </section>
             <div>
-                <h1>texto grande omg</h1>
-                <p>texto bien raro solo esta aqui para ver si funciona la jodienda eta</p>
+                {/*<Introduccion />*/}
+            </div>
+            
+            <div>
+                <h1>La Revolucion Tecnologica</h1>
+                <p>Texto de prueba tecnica</p>
+                
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                <h1>La Revolucion Tecnologica</h1>
+                
             </div>
         </main>
     )

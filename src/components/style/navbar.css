@@ -1,0 +1,58 @@
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+h1 {
+    display: flex;
+    flex: 2;
+    align-self: center;
+    color: #ffffff;
+}
+
+.control {
+    display: flex;
+    flex: 0.5;
+    align-self: center;
+    justify-content: center;
+    color: #B8C7E0;
+    
+    margin-right: 25px;
+    
+    border: #26475C;
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 5px;
+    
+}
+
+.logo {
+    display: flex;
+    height: 90px;
+    width: auto;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    background-color: #0B1120;
+    
+    height: 80px;
+    
+    border-width: 10px;
+    border-color: #0B1020;
+    border-style: solid;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    
+    box-shadow: 0 5px 20px white;
+}
+
+.links {
+    display: flex;
+    flex: 2;
+}

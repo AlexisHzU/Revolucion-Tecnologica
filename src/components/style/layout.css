@@ -1,0 +1,15 @@
+body {
+    background-color: white;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    
+}
+
+a {
+    text-decoration: none;
+}
+
+#inicio {
+    scroll-margin-top: 100px;
+}
